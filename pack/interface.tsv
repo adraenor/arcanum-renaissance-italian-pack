@@ -17,7 +17,6 @@
 3x3 fire curtain for 10 sec., damages everyone [Crafting]	Cortina di fuoco 3x3 per 10 sec., danneggia tutti [Fabbricazione]
 3x3 smoke veil for 10 sec. stops ranged attacks [Crafting]	Velo di fumo 3x3 per 10 sec., ferma gli attacchi a distanza [Fabbricazione]
 5 to 10 min depending on your PC  ·  About 8 GB on disk	Da 5 a 10 min a seconda del PC  ·  Circa 8 GB su disco
-5 to 10 min depending on your PC  ·  About 8 GB on disk, plus temporary space	Da 5 a 10 min a seconda del PC  ·  Circa 8 GB su disco, più spazio temporaneo
 < Previous	< Precedente
 < Transfer all	< Trasferisci tutto
 @i43@:1-1 @i44@:1-3 @i28@ (free/occupied off hand):6/8 [Crafting]	@i43@:1-1 @i44@:1-3 @i28@ (mano sec. libera/occupata):6/8 [Fabbricazione]
@@ -485,7 +484,6 @@ Borderless fullscreen uses the desktop resolution.	Lo schermo intero senza bordi
 Both sectors are safe. Explore the island or return to the menu to replay the tutorial.	Entrambi i settori sono sicuri. Esplora l'isola o torna al menu per rigiocare il tutorial.
 Both sizes are converted to 256 colors, compatible with the classic game.	Entrambi i formati vengono convertiti a 256 colori, compatibili con il gioco classico.
 Button text	Testo dei pulsanti
-Button label size	Dimensione testo dei pulsanti
 By click	Per clic
 By coordinates	Per coordinate
 Camera mode	Modalità telecamera
@@ -643,7 +641,6 @@ Game rules	Regole di gioco
 Gamepad	Gamepad
 Gamepad support	Supporto gamepad
 Generate (about 8 GB)	Genera (circa 8 GB)
-Prepare (about 8 GB)	Prepara (circa 8 GB)
 Generate HD maps?	Generare le mappe HD?
 Generation stopped; you can resume here.	Generazione interrotta; puoi riprendere da qui.
 Go back [B] and choose Rest from the right bumper wheel to see how long you can rest.	Torna indietro [B] e scegli Riposa dalla ruota RB o R1 per vedere per quanto tempo puoi riposare.
@@ -653,7 +650,6 @@ Graphics	Grafica
 Grouped — click = to ungroup	Raggruppato — fai clic su = per separare
 Guard’s mission: the exits are open. Cross to the east and fight the three wolves in turn-based combat.	Missione della guardia: le uscite sono aperte. Attraversa verso est e combatti i tre lupi a turni.
 HD maps	Mappe HD
-Clearer local maps	Mappe locali più nitide
 HD maps are already ready.	Le mappe HD sono già pronte.
 HD maps are ready.	Le mappe HD sono pronte.
 Halves fatigue consumption for 180 sec. [Crafting]	Dimezza il consumo di fatica per 180 sec. [Fabbricazione]
@@ -713,35 +709,6 @@ Key bindings	Assegnazione tasti
 Keyboard / mouse	Tastiera / mouse
 Known to have died	Decesso accertato
 LB: quick slots · RB: menus · LT / RT: zoom · Start: pause	LB: slot rapidi · RB: menu · LT / RT: zoom · Start: pausa
-Welcome to Arcanum Renaissance. Move with [LS] and point with [RS]. Confirm with [A] and go back with [B]. Press [View] to skip optional lessons.	Benvenuto in Arcanum Renaissance. Muoviti con [LS] e punta con [RS]. Conferma con [A] e torna indietro con [B]. Premi [View] per saltare le lezioni facoltative.
-Face the guard and interact [A]. Choose a reply with [D-pad] and confirm [A] to invite him along.	Rivolgiti alla guardia e interagisci [A]. Scegli una risposta con [D-pad] e conferma [A] per reclutarla.
-Tilt [LS] to walk with the guard. Push it all the way to run. His portrait shows his health and fatigue.	Inclina [LS] per camminare con la guardia, spingila fino in fondo per correre. Il suo ritratto mostra la sua salute e fatica.
-Zoom in with [RT] and out with [LT].	Aumenta lo zoom con [RT] e riducilo con [LT].
-Press [Down] to open your inventory. Use [D-pad] to move between items.	Premi [Down] per aprire l’inventario. Usa [D-pad] per spostarti tra gli oggetti.
-Select the search box [A]. On Steam Deck, press [Steam] + [DeckX] together to type. Clear the search afterwards.	Seleziona la casella di ricerca [A]. Su Steam Deck, premi [Steam] + [DeckX] insieme per scrivere. Poi cancella la ricerca.
-Point at Weapons with [RS] and confirm [A] to filter your pack.	Punta su Armi con [RS] e conferma [A] per filtrare lo zaino.
-Select All [A], then point at an item with [RS] to read its details.	Seleziona Tutti [A], poi punta su un oggetto con [RS] per leggerne i dettagli.
-Close your pack [B]. Hold [LB], then squeeze [LT] to see the second set of quick slots.	Chiudi lo zaino [B]. Tieni premuto [LB], poi premi [LT] per vedere il secondo set di slot rapidi.
-Point at the small link on the guard’s portrait with [RS] and confirm [A] to detach him.	Punta sul piccolo collegamento sul ritratto della guardia con [RS] e conferma [A] per separarlo.
-Press L3 to switch to the guard, then move him towards the fireplace with [LS].	Premi L3 per passare alla guardia, poi spostala verso il camino con [LS].
-Press [Right] to open the island map.	Premi [Right] per aprire la mappa dell’isola.
-Use [LT] / [RT] to zoom on the map. Pan with [LS] and point with [RS].	Usa [LT] / [RT] per ingrandire la mappa. Spostala con [LS] e punta con [RS].
-Close the map [B]. Press [Up] to open the journal.	Chiudi la mappa [B]. Premi [Up] per aprire il diario.
-Open Quests [A]. Point at In progress with [RS] and confirm [A] to filter the list.	Apri Missioni [A]. Punta su In corso con [RS] e conferma [A] per filtrare l'elenco.
-Close the journal [B]. Press [Left] to open your character sheet. Switch sections with [LB] / [RB].	Chiudi il diario [B]. Premi [Left] per aprire la scheda personaggio. Cambia sezione con [LB] / [RB].
-Close your sheet [B]. Hold [RB], point at Magic and release. Highlight Agility of Fire, open quick slots [X], choose slot two and confirm [A].	Chiudi la scheda [B]. Tieni premuto [RB], punta su Magia e rilascia. Evidenzia Agilità del Fuoco, apri gli slot rapidi [X], scegli il secondo slot e conferma [A].
-Go back [B] and open Skills with [RB] wheel. Highlight Pick Pocket, open quick slots [X] and confirm slot three [A].	Torna indietro [B] e apri Abilità con la ruota [RB]. Evidenzia Borseggio, apri gli slot rapidi [X] e conferma lo slot 3 [A].
-Close the panel [B]. Hold [RB], point at Schematics and release to see crafting components.	Chiudi il pannello [B]. Tieni premuto [RB], punta su Schemi e rilascia per vedere i componenti di fabbricazione.
-Go back [B] and choose Rest from [RB] wheel to see how long you can rest.	Torna indietro [B] e scegli Riposa dalla ruota [RB] per vedere per quanto tempo puoi riposare.
-The exits are open. Press [Right]. Mark a route east with [RS] and confirm [A]. Select Follow the plotted route [A].	Le uscite sono aperte. Premi [Right]. Traccia un percorso verso est con [RS] e conferma [A]. Seleziona Segui il percorso tracciato [A].
-Move east with [LS] to find the three wolves. Use the top face button [Y] to enter combat. Stay in turn-based mode.	Spostati verso est con [LS] per trovare i tre lupi. Usa il pulsante superiore [Y] per entrare in combattimento. Resta in modalità a turni.
-Click [R3] to cycle targets. Attack [A], then click [L3] to end your turn.	Premi [R3] per scorrere i bersagli. Attacca [A], poi premi [L3] per terminare il turno.
-Point at the highlighted companion control with [RS] and confirm [A] to switch between manual and automatic turns.	Punta sul comando evidenziato del compagno con [RS] e conferma [A] per alternare tra turni manuali e automatici.
-Point at the combat log with [RS] and open it [A] to review attacks. Defeat all three wolves.	Punta sul registro di combattimento con [RS] e aprilo [A] per leggere gli attacchi. Sconfiggi tutti e tre i lupi.
-[LS]: pan · LT / RT: zoom	[LS]: sposta · LT / RT: zoom
-%s: quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: slot rapido. %s: usa o trasferisci. L3: prendi tutto, termina turno o cambia membro. R3: bersaglio successivo. Inventario: LT/RT filtro. Mappa: [LS]. %s / %s / Start: salta filmato.
-Next character (Tab)	Personaggio successivo (Tab)
-LT + left (-) / right (+) · LB/RB (member) · RT (section)	LT + sinistra (-) / destra (+) · LB/RB (personaggio) · RT (sezione)
 LT + up/down: adjust points · LB/RB: switch sections	LT + su/giù: regola punti · LB/RB: cambia sezione
 LT: Alt bar	LT: barra Alt
 Language change cancelled	Cambio lingua annullato
@@ -774,7 +741,6 @@ Makes the target invisible to undead unless provoked.	Rende il bersaglio invisib
 Manage languages…	Gestisci lingue…
 Manual allies	Alleati manuali
 Maps are generated from your installed game files.	Le mappe vengono generate dai file del gioco installati.
-Maps of towns and dungeons are made from your installed game files.	Le mappe di città e sotterranei vengono create dai file del gioco installati.
 Menu / journal	Menu / diario
 Menu wheel (hold)	Ruota dei menu (tieni premuto)
 Menus	Menu
@@ -889,7 +855,6 @@ Restores up to 30pts of Fatigue, MA scaled.	Ripristina fino a 30 punti Fatica, i
 Restores up to 70pts of Fatigue, MA scaled.	Ripristina fino a 70 punti Fatica, in base all'attitudine magica.
 Resume	Riprendi
 Resume from Options > Graphics > HD maps.	Riprendi da Opzioni > Grafica > Mappe HD.
-Resume from Options > Graphics > Clearer local maps.	Riprendi da Opzioni > Grafica > Mappe locali più nitide.
 Return to All, then hover over an item. Read its card on the right and scroll through longer descriptions.	Torna a Tutti, poi passa su un oggetto. Leggi la sua scheda a destra e scorri le descrizioni più lunghe.
 Return to your inventory. Highlight the potion, open the quick slots [X] and confirm the first slot [A].	Torna all’inventario. Evidenzia la pozione, apri gli slot rapidi [X] e conferma il primo slot [A].
 Revert	Ripristina
@@ -1290,3 +1255,80 @@ Previous party member	Membro precedente del gruppo
 Next party member	Membro successivo del gruppo
 Convert to HD	Converti in HD
 HD map ready	Mappa HD pronta
+Welcome to Arcanum Renaissance. Move with [LS] and point with [RS]. Confirm with [A] and go back with [B]. Press [View] to skip optional lessons.	Benvenuto in Arcanum Renaissance. Muoviti con [LS] e punta con [RS]. Conferma con [A] e torna indietro con [B]. Premi [View] per saltare le lezioni facoltative.
+Face the guard and interact [A]. Choose a reply with [D-pad] and confirm [A] to invite him along.	Rivolgiti alla guardia e interagisci [A]. Scegli una risposta con [D-pad] e conferma [A] per reclutarla.
+Tilt [LS] to walk with the guard. Push it all the way to run. His portrait shows his health and fatigue.	Inclina [LS] per camminare con la guardia, spingila fino in fondo per correre. Il suo ritratto mostra la sua salute e fatica.
+Zoom in with [RT] and out with [LT].	Aumenta lo zoom con [RT] e riducilo con [LT].
+Press [Down] to open your inventory. Use [D-pad] to move between items.	Premi [Down] per aprire l’inventario. Usa [D-pad] per spostarti tra gli oggetti.
+Select the search box [A]. On Steam Deck, press [Steam] + [DeckX] together to type. Clear the search afterwards.	Seleziona la casella di ricerca [A]. Su Steam Deck, premi [Steam] + [DeckX] insieme per scrivere. Poi cancella la ricerca.
+Point at Weapons with [RS] and confirm [A] to filter your pack.	Punta su Armi con [RS] e conferma [A] per filtrare lo zaino.
+Select All [A], then point at an item with [RS] to read its details.	Seleziona Tutti [A], poi punta su un oggetto con [RS] per leggerne i dettagli.
+Close your pack [B]. Hold [LB], then squeeze [LT] to see the second set of quick slots.	Chiudi lo zaino [B]. Tieni premuto [LB], poi premi [LT] per vedere il secondo set di slot rapidi.
+Point at the small link on the guard’s portrait with [RS] and confirm [A] to detach him.	Punta sul piccolo collegamento sul ritratto della guardia con [RS] e conferma [A] per separarlo.
+Press L3 to switch to the guard, then move him towards the fireplace with [LS].	Premi L3 per passare alla guardia, poi spostala verso il camino con [LS].
+Press [Right] to open the island map.	Premi [Right] per aprire la mappa dell’isola.
+Use [LT] / [RT] to zoom on the map. Pan with [LS] and point with [RS].	Usa [LT] / [RT] per ingrandire la mappa. Spostala con [LS] e punta con [RS].
+Close the map [B]. Press [Up] to open the journal.	Chiudi la mappa [B]. Premi [Up] per aprire il diario.
+Open Quests [A]. Point at In progress with [RS] and confirm [A] to filter the list.	Apri Missioni [A]. Punta su In corso con [RS] e conferma [A] per filtrare l'elenco.
+Close the journal [B]. Press [Left] to open your character sheet. Switch sections with [LB] / [RB].	Chiudi il diario [B]. Premi [Left] per aprire la scheda personaggio. Cambia sezione con [LB] / [RB].
+Close your sheet [B]. Hold [RB], point at Magic and release. Highlight Agility of Fire, open quick slots [X], choose slot two and confirm [A].	Chiudi la scheda [B]. Tieni premuto [RB], punta su Magia e rilascia. Evidenzia Agilità del Fuoco, apri gli slot rapidi [X], scegli il secondo slot e conferma [A].
+Go back [B] and open Skills with [RB] wheel. Highlight Pick Pocket, open quick slots [X] and confirm slot three [A].	Torna indietro [B] e apri Abilità con la ruota [RB]. Evidenzia Borseggio, apri gli slot rapidi [X] e conferma lo slot 3 [A].
+Close the panel [B]. Hold [RB], point at Schematics and release to see crafting components.	Chiudi il pannello [B]. Tieni premuto [RB], punta su Schemi e rilascia per vedere i componenti di fabbricazione.
+Go back [B] and choose Rest from [RB] wheel to see how long you can rest.	Torna indietro [B] e scegli Riposa dalla ruota [RB] per vedere per quanto tempo puoi riposare.
+The exits are open. Press [Right]. Mark a route east with [RS] and confirm [A]. Select Follow the plotted route [A].	Le uscite sono aperte. Premi [Right]. Traccia un percorso verso est con [RS] e conferma [A]. Seleziona Segui il percorso tracciato [A].
+Move east with [LS] to find the three wolves. Use the top face button [Y] to enter combat. Stay in turn-based mode.	Spostati verso est con [LS] per trovare i tre lupi. Usa il pulsante superiore [Y] per entrare in combattimento. Resta in modalità a turni.
+Click [R3] to cycle targets. Attack [A], then click [L3] to end your turn.	Premi [R3] per scorrere i bersagli. Attacca [A], poi premi [L3] per terminare il turno.
+Point at the highlighted companion control with [RS] and confirm [A] to switch between manual and automatic turns.	Punta sul comando evidenziato del compagno con [RS] e conferma [A] per alternare tra turni manuali e automatici.
+Point at the combat log with [RS] and open it [A] to review attacks. Defeat all three wolves.	Punta sul registro di combattimento con [RS] e aprilo [A] per leggere gli attacchi. Sconfiggi tutti e tre i lupi.
+[LS]: pan · LT / RT: zoom	[LS]: sposta · LT / RT: zoom
+%s: quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: slot rapido. %s: usa o trasferisci. L3: prendi tutto, termina turno o cambia membro. R3: bersaglio successivo. Inventario: LT/RT filtro. Mappa: [LS]. %s / %s / Start: salta filmato.
+Next character (Tab)	Personaggio successivo (Tab)
+LT + left (-) / right (+) · LB/RB (member) · RT (section)	LT + sinistra (-) / destra (+) · LB/RB (personaggio) · RT (sezione)
+5 to 10 min depending on your PC  ·  About 8 GB on disk, plus temporary space	Da 5 a 10 min a seconda del PC  ·  Circa 8 GB su disco, più spazio temporaneo
+Button label size	Dimensione testo dei pulsanti
+Prepare (about 8 GB)	Prepara (circa 8 GB)
+Clearer local maps	Mappe locali più nitide
+Maps of towns and dungeons are made from your installed game files.	Le mappe di città e sotterranei vengono create dai file del gioco installati.
+Resume from Options > Graphics > Clearer local maps.	Riprendi da Opzioni > Grafica > Mappe locali più nitide.
+Character portraits	Ritratti dei personaggi
+Item icons	Icone degli oggetti
+Videos	Filmati
+Use clearer portraits when installed.	Ritratti più nitidi, se installati.
+Use clearer inventory icons when installed.	Icone più nitide, se installate.
+Play improved videos when installed.	Filmati migliorati, se installati.
+On	Attivato
+Off	Disattivato
+Visual enhancements	Miglioramenti visivi
+Improved graphics	Grafica migliorata
+Turn off enhancements without losing your choices.	Disattiva i miglioramenti e conserva le tue scelte.
+World textures	Texture del mondo
+Use sharper world textures when the pack is installed.	Texture del mondo più nitide, se il pacchetto è installato.
+Story slides	Immagini della storia
+Use sharper pictures.	Usa immagini più nitide.
+World map	Mappa del mondo
+Use a sharper map.	Usa una mappa più nitida.
+Detailed local maps	Mappe locali dettagliate
+Show extra detail on prepared local maps.	Più dettagli sulle mappe già preparate.
+Manage files…	Gestisci file…
+Prepare maps, add or delete movies.	Prepara le mappe, aggiungi o elimina filmati.
+Movement keys move you.	I tasti muovono il personaggio.
+Movement keys pan the view.	I tasti spostano la visuale.
+HD	HD
+Original	Originale
+HD (saved)	HD (memorizzato)
+Original (saved)	Originale (memorizzato)
+HD (selected)	HD (scelto)
+Original (selected)	Originale (scelto)
+Applying original textures…	Applicazione delle texture originali…
+Applying HD textures…	Applicazione delle texture HD…
+Using original textures while Improved graphics is off.	Texture originali in uso: Grafica migliorata è disattivata.
+Install a compatible texture pack to use HD.	Installa un pacchetto di texture compatibile per usare l’HD.
+This display mode does not support HD textures.	Questa modalità schermo non supporta le texture HD.
+Using original textures: this scene does not support HD.	Texture originali in uso: questa scena non supporta l’HD.
+Using original textures: not enough memory for HD.	Texture originali in uso: memoria insufficiente per l’HD.
+Using original textures while the HD scene is prepared.	Texture originali in uso durante la preparazione della scena HD.
+Using original textures: HD textures are unavailable.	Texture originali in uso: le texture HD non sono disponibili.
+HD rendering will resume after the display resets.	La modalità HD riprenderà dopo il ripristino dello schermo.
+HD textures are not available yet.	Le texture HD non sono ancora disponibili.
+Graphics: Classic / HD	Grafica: classica / HD
+Turn on Improved graphics in Options to switch world textures.	Attiva Grafica migliorata in Opzioni per cambiare le texture del mondo.
