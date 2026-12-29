@@ -51,3 +51,12 @@ TRADUZIONE ITALIANA ORIGINALE
 -----------------------------
 Tommaso (Sololuminoso), progetto arcanum-traduzione:
   https://github.com/Sololuminoso/arcanum-traduzione
+
+ADATTAMENTO PER ARCANUM RENAISSANCE
+-----------------------------------
+Michele (MicheleLopsDev) ha allineato i dialoghi a UAP e agli hotfix
+e ha corretto le forme femminili per le protagoniste.
+  https://github.com/MicheleLopsDev/arcanum-renaissance-italian-pack
+
+Manutenzione e aggiornamenti del pacchetto distribuito dal launcher
+  https://github.com/adraenor/arcanum-renaissance-italian-pack

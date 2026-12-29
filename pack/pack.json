@@ -1,5 +1,5 @@
 {
-  "author": "Sololuminoso (fan-made Italian translation for Arcanum Renaissance)",
+  "author": "Tommaso (Sololuminoso), Michele (MicheleLopsDev) and Renaissance contributors",
   "editions": [
     "en"
   ],
@@ -15,5 +15,5 @@
   ],
   "name": "Italiano",
   "uap": "2.0.2",
-  "version": "1.0.3"
+  "version": "1.0.4"
 }

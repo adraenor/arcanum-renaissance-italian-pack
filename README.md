@@ -6,9 +6,9 @@ Traduzione italiana amatoriale di *Arcanum: Of Steamworks and Magick Obscura* pe
 
 ## Crediti
 
-La traduzione italiana è opera di **Tommaso ([Sololuminoso](https://github.com/Sololuminoso))** e nasce dal suo progetto [**arcanum-traduzione**](https://github.com/Sololuminoso/arcanum-traduzione). Tommaso ha tradotto i testi inglesi originali, presi dai vecchi CD del gioco. Questo repository la adatta al formato dei language pack di Arcanum Renaissance.
+La traduzione italiana è opera di **Tommaso ([Sololuminoso](https://github.com/Sololuminoso))** e nasce dal suo progetto [**arcanum-traduzione**](https://github.com/Sololuminoso/arcanum-traduzione). Tommaso ha tradotto i testi inglesi originali, presi dai vecchi CD del gioco. **Michele ([MicheleLopsDev](https://github.com/MicheleLopsDev))** ha curato [il pacchetto per Renaissance](https://github.com/MicheleLopsDev/arcanum-renaissance-italian-pack), allineando i dialoghi a UAP e agli hotfix e correggendo le forme femminili. Questo fork raccoglie gli aggiornamenti distribuiti dal launcher.
 
-*The Italian translation is by Tommaso (Sololuminoso), from his project [arcanum-traduzione](https://github.com/Sololuminoso/arcanum-traduzione), translated from the original English CD release.*
+*The Italian translation is by Tommaso (Sololuminoso), from his project [arcanum-traduzione](https://github.com/Sololuminoso/arcanum-traduzione), translated from the original English CD release. Michele (MicheleLopsDev) adapted the pack for Renaissance, UAP and the hotfixes.*
 
 Altri crediti:
 
@@ -26,7 +26,11 @@ Altri crediti:
 
 ## Installazione
 
-1. Scarica `arcanum-it-1.0.3.zip` dalla pagina [Releases](../../releases) e confronta lo SHA-256 con quello pubblicato.
+Dal launcher, apri **Game language** e scegli **Manage languages…** per scaricare o aggiornare il pacchetto italiano.
+
+Per l’installazione manuale
+
+1. Scarica lo ZIP `arcanum-it-*.zip` dalla pagina [Releases](https://github.com/adraenor/arcanum-renaissance-italian-pack/releases/latest) e confronta lo SHA-256 con quello pubblicato.
 2. Copia lo ZIP, senza estrarlo, in `modern-ui/language-packs/` dentro la cartella del gioco.
 3. Nel launcher apri **Languages** (dalla 2.6.5: **Game language**, poi **Manage languages…**), trova lo ZIP con le frecce, scegli **Import** e seleziona l'italiano.
 
