@@ -499,7 +499,6 @@ Change portrait	Cambia ritratto
 Change without moving	Cambia senza spostare
 Changes unavailable	Modifiche non disponibili
 Change…	Modifica…
-Character sheet	Scheda del personaggio
 Checking UAP and Hotfixes…	Verifica di UAP e Hotfix…
 Checking and changing the save directory…	Verifica e cambio della cartella di salvataggio…
 Checking and preparing…	Verifica e preparazione…
@@ -615,7 +614,6 @@ Enter a valid email address or leave it blank.	Inserisci un indirizzo e-mail val
 Enter: new line	Invio: nuova riga
 Environment override	Variabile d'ambiente
 Equip or remove a weapon or armour. You can then restore your preferred equipment.	Equipaggia o rimuovi un'arma o un'armatura. Poi potrai ripristinare il tuo equipaggiamento preferito.
-Equipment	Equipaggiamento
 Error code: %d (0x%08X)	Codice errore: %d (0x%08X)
 Escape cancels. Backspace clears the binding.	Esc annulla. Backspace cancella l'associazione.
 Example: reaction -20, alignment max -200	Esempio: reaction -20, alignment max -200
@@ -711,7 +709,6 @@ Key bindings	Assegnazione tasti
 Keyboard / mouse	Tastiera / mouse
 Known to have died	Decesso accertato
 LB: quick slots · RB: menus · LT / RT: zoom · Start: pause	LB: slot rapidi · RB: menu · LT / RT: zoom · Start: pausa
-LT + left (-) / right (+) · LB/RB (section)	LT + sinistra (-) / destra (+) · LB/RB (sezione)
 LT + up/down: adjust points · LB/RB: switch sections	LT + su/giù: regola punti · LB/RB: cambia sezione
 LT: Alt bar	LT: barra Alt
 Language change cancelled	Cambio lingua annullato
@@ -1247,4 +1244,10 @@ Original edition	Edizione originale
 Selected	Selezionato
 Spanish (existing installation)	Spagnolo (installazione esistente)
 The installed pack is invalid or incompatible. See Manage languages.	Il pacchetto installato non è valido o non è compatibile. Vedi Gestisci lingue.
+Character sheet	Scheda del personaggio
+Equipment	Equipaggiamento
+LT + left (-) / right (+) · LB/RB (section)	LT + sinistra (-) / destra (+) · LB/RB (sezione)
 Edge scroll speed	Velocità ai bordi
+Points spent %d/5 · Rank %d/20 · Modifier %+d	Punti spesi %d/5 · Grado %d/20 · Modificatore %+d
+Next point · Requires %s %d · Gain %+d	Punto successivo · Richiede %s %d · Aumento %+d
+No immediate gain. Repeat the action to spend the point.	Nessun beneficio immediato. Ripeti l’azione per spendere il punto.
