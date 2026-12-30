@@ -1352,8 +1352,8 @@ Total %s  ·  Free %s	Totale: %s  ·  Libero: %s
 The places you walk through keep their original graphics.	I luoghi che attraversi mantengono la grafica originale.
 Refusing or changing the size deletes %s already received.	Rifiutare o cambiare dimensione elimina %s già scaricati.
 Refusing deletes %s already received.	Rifiutare elimina %s già scaricati.
-Download. %s suits this screen	Download. %s è adatto a questo schermo
-Download. Best for this screen: %s	Download. Consigliato per questo schermo: %s
+Download. %s suits this screen	%s per questo schermo
+Download. Best for this screen: %s	Formato consigliato: %s
 Movies	Filmati
 The movies need %s more space. The pictures will be installed now.	Mancano %s per i filmati. Le immagini verranno installate ora.
 D-pad: choose, change size  ·  %s: select  ·  %s: play	Croce: scegli, cambia dimensione  ·  %s: conferma  ·  %s: gioca
@@ -1416,3 +1416,7 @@ Highlight the gold coins and open the item menu with the left face button [X]. U
 Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Seleziona la pozione e apri il suo menu [X]. Scegli Assegna slot rapido [A] e conferma il primo slot [A].
 Subtitles	Sottotitoli
 Movies and ending slides.	Filmati e diapositive finali.
+High demand, try again later	Servizio sovraccarico, riprova più tardi
+The downloaded part is kept.	La parte scaricata viene conservata.
+Older releases	Versioni precedenti
+Visit project	Vai al progetto
