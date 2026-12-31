@@ -9,11 +9,11 @@
   "license": "GPL-3.0-or-later; AID descriptions under MIT (see notices/gpl3.txt, notices/credits.txt and notices/aid-mit.txt)",
   "locale": "it",
   "maximum": "2.99.99",
-  "minimum": "2.6.0",
+  "minimum": "2.8.1",
   "modules": [
     "Arcanum"
   ],
   "name": "Italiano",
   "uap": "2.0.2",
-  "version": "1.0.4"
+  "version": "1.0.5"
 }
