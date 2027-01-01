@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:05,960
+Senza un re forte, il clan dei nani si divise e ne seguì una guerra sanguinosa.
+
+2
+00:00:06,760 --> 00:00:12,415
+Col tempo il conflitto fu risolto, ma i nani non furono mai più gli stessi
+
+3
+00:00:12,415 --> 00:00:15,980
+e si isolarono per sempre dal mondo esterno.

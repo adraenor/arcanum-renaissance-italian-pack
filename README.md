@@ -21,7 +21,7 @@ Altri crediti:
 ## Requisiti
 
 - Arcanum in edizione inglese
-- Arcanum Renaissance 2.6.0 o successivo
+- Arcanum Renaissance 2.8.1 o successivo (per le versioni precedenti il launcher propone il pacchetto 1.0.4)
 - UAP 2.0.2 e Hotfix 1.2.0, installabili dal launcher
 
 ## Installazione
@@ -39,7 +39,7 @@ Scegliendo **Disabled** si torna ai testi inglesi. Le voci restano in lingua ori
 ## Contenuto
 
 - `pack/interface.tsv`: interfaccia di Renaissance e del launcher
-- `pack/global/` e `pack/module/`: dialoghi, diario, oggetti, libri, giornali e note
+- `pack/global/` e `pack/module/`: dialoghi, diario, oggetti, libri, giornali, note e sottotitoli `.srt` di filmati e diapositive finali
 - `pack/notices/`: crediti e licenze
 
 ## Limiti noti
@@ -47,7 +47,7 @@ Scegliendo **Disabled** si torna ai testi inglesi. Le voci restano in lingua ori
 - Dalla 1.0.3 i personaggi si rivolgono al femminile a una protagonista donna in 1.259 battute che prima erano al maschile. Può restare qualche caso isolato: le segnalazioni sono benvenute.
 - Le razze che il gioco riserva ai soli uomini (nani, gnomi, halfling e mezzogre) restano al maschile.
 - Il filtro testuale `text_filter_sleep.mes` non è tradotto e resta quello del gioco.
-- Le voci non sono doppiate.
+- Le voci non sono doppiate. I filmati e le diapositive finali hanno sottotitoli in italiano.
 
 ## Modificare la traduzione
 
