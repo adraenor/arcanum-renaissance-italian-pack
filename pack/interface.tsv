@@ -1562,3 +1562,23 @@ Could not open this file.	Impossibile aprire il file.
 The new editors are not available in this release yet.	I nuovi editor non sono ancora disponibili in questa versione.
 GitHub is limiting update checks. Try again later, or play now.	GitHub limita la verifica degli aggiornamenti. Riprova più tardi o gioca ora.
 GitHub update check unavailable. Try again later, or play now.	Verifica degli aggiornamenti su GitHub non disponibile. Riprova più tardi o gioca ora.
+No quick save yet. Make one first.	Non ci sono salvataggi rapidi. Creane uno prima.
+Quick save	Salvataggio rapido
+Checkpoint	Punto di controllo
+Manual saves	Manuali
+Quick saves	Rapidi
+Autosaves	Automatici
+By location	Per luogo
+Saves	Salvataggi
+Quick saves kept	Salvataggi rapidi da tenere
+When you reach this limit, the next quick save replaces the oldest.	Raggiunto il limite, il nuovo salvataggio rapido sostituisce il più vecchio.
+Every %d min	Ogni %d min
+Periodic save	Salvataggio periodico
+Counts time played. Waits until combat and dialogue are over.	Conta il tempo di gioco. Attende la fine di combattimenti e dialoghi.
+Periodic saves kept	Salvataggi periodici da tenere
+Lets you go back about %d minutes.	Puoi tornare indietro di circa %d minuti.
+Location saves	Salvataggi per luogo
+Keeps your first and latest arrival in each place.	Conserva la prima e l’ultima visita in ogni luogo.
+%s · %s saves · %s MB total · %s MB largest	%s · %s salvataggi · %s MB totali · il più grande %s MB
+first arrival	prima visita
+latest arrival	ultima visita
