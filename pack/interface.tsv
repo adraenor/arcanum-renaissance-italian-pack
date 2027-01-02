@@ -1547,3 +1547,16 @@ Some saves need review or could not be converted. Check report.json in save-back
 Installation or conversion failed. Keep your original saves and try again.	Installazione o conversione non riuscita. Conserva i salvataggi originali e riprova.
 Fix dialogues, items and areas. Your UAP stays. Saves are copied and checked first. HD maps must be prepared again. Some fixes may not reach a game in progress.	Correggono dialoghi, oggetti e zone. Il tuo UAP resta. I salvataggi sono prima copiati e verificati. Le mappe HD vanno rifatte. Alcune correzioni possono non agire su una partita in corso.
 Unofficial patch with the Race Mod. Changes quests, scripts, statistics, items and races; a campaign in progress may hit blocked quests or incompatibilities. Saves are copied and checked first, original files stay. HD maps must be prepared again.	Patch non ufficiale con Race Mod. Cambia missioni, script, statistiche, oggetti e razze; una partita in corso può bloccarsi o essere incompatibile. Salvataggi prima copiati e verificati, originali conservati. Le mappe HD vanno rifatte.
+Tools	Strumenti
+Editor guide	Guida agli editor
+Download both	Scarica entrambi
+Launch WorldEd	Avvia WorldEd
+Launch ScrEditor	Avvia ScrEditor
+Create maps and edit the game world.	Crea mappe e modifica il mondo di gioco.
+Write scripts and dialogues.	Scrivi script e dialoghi.
+Both editors install together.	I due editor si installano insieme.
+Download available on Windows only.	Download disponibile solo per Windows.
+Downloading…	Download in corso…
+Download or verification failed. Try again.	Download o verifica non riusciti. Riprova.
+Could not open this file.	Impossibile aprire il file.
+The new editors are not available in this release yet.	I nuovi editor non sono ancora disponibili in questa versione.
